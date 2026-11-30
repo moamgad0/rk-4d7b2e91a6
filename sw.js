@@ -1,5 +1,5 @@
 // bump VERSION on every publish
-const VERSION = 'v1198-2026-11-29';
+const VERSION = 'v1199-2026-11-30';
 const CACHE = 'shelf-' + VERSION;
 const CORE = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png'];
 self.addEventListener('install', e => {
